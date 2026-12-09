@@ -42,11 +42,11 @@ I'm looking for a **remote, full-time role** in software, AI, cloud or DevOps en
 
 ### ☁️ [BezaForge](https://github.com/thejollydev/bezaforge-infrastructure)
 
-**My studio's private cloud, built entirely as code.** Terraform declares the Proxmox VMs, Ansible configures every host, and Docker services run behind Traefik over segmented VLANs. Local LLM inference on a passed-through GPU, full monitoring, and encrypted off-site backups every day.
+**My studio's private cloud, built entirely as code.** Three bare-metal machines, every host configured by Ansible, Docker services behind Traefik over segmented VLANs. Local LLM inference on the workstation's GPU, full monitoring, and encrypted off-site backups every day. The same repository provisions my Arch Linux workstations.
 
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
 <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible" />
-<img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" alt="Arch Linux" />
 <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
 
 </td>
@@ -78,8 +78,6 @@ I'm looking for a **remote, full-time role** in software, AI, cloud or DevOps en
 </td>
 </tr>
 </table>
-
-Also: ⚙️ **[ansible-arch](https://github.com/thejollydev/ansible-arch)**, one idempotent playbook that provisions my Arch Linux workstations end to end.
 
 ## <img src="https://readme-typing-svg.demolab.com?font=Inter+Tight&weight=700&size=26&duration=1&pause=100000&color=F472B6&vCenter=true&repeat=false&width=360&height=34&lines=What+I+do+with+AI" alt="What I do with AI" height="34" />
 
